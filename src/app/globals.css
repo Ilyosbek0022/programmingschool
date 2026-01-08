@@ -1,26 +1,315 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+body{
+  margin: 2px;
+  color: white;
+  
+  background-color: black;
+}
+.left-side{
+  display: flex;
+  font-size: 25px;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  justify-content: space-around;
+  width: 50%;
+  background-color: #111417;
+  border-radius: 10px;
+  
+  height: 100ch;
+  
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.button{
+  background-color: #c9ab00;
+  border-radius: 200px;
+  height: 40px;
+  width: 150px;
+}
+.buttons{
+  display: flex;
+  gap: 20px;
+} h1{
+  color: #c9ab00;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 25px;
+}
+header{  
+
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+background-color: #111417;
+  width:100% ;
+  justify-content: space-between;
+  align-items: center;
+  height: 90px;
+  
+  
+}
+.bar{
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+gap: 9px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+main img{
+height: 287px;
+width: 287px;
+}
+.all{
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+}
+main{
+  display: flex;
+  flex-wrap: wrap;
+  
+}
+.betweens{
+    
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+  
+  width: auto;
+  height: 300px;
+  align-items: center;
+  padding: 50px;
+  background-color: #111417;
+}
+.img{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+  width: auto;
+  height: 200px;
+}
+.main-text{
+  
+  width: auto;
+  height: 200px;
+}
+main{height: 100%;
+width: 100%;
+  background-color: #111417;
+border-radius: 10px;
+}
+.main-text  h1,h1{
+  color: #c9ab00;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  width: fit-content;
+  font-weight: 700;
+  font-size: x-large;
+  font-style: normal;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 20px;
+}
+header h1{
+  color: #003399;
+  font-size: 30px;
+}
+.card {
+
+  background-color: #1a1d21;
+  border: 0.5px solid black;
+  box-shadow: 2px 5px 6px 1px rgba(0, 0, 0, 0.475);
+  height: 60px; 
+  
+  text-align: center;
+  border-radius: 10px;
+  font-size: 16px;
+}
+.cart{
+  
+  border: 0.5px solid black;
+  box-shadow: 2px 5px 6px 1px rgba(0, 0, 0, 0.475);
+  height: fit-content;
+  width: fit-content;
+  font-size: 16px;
+  border-radius: 10px;
+  padding: 15px;  
+  background-color: #1a1d21;
+}
+.infos{
+    display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 20px;
+  justify-content: center;
+
+  align-items: center;
+}
+.parent{
+  padding: 50px;
+}
+footer{
+  display: flex;
+  margin: 0 auto;
+  padding: 10px;
+}
+footer p{
+  font-size: 30px;
+color: #003399;
+font-weight: 700;
+}
+
+.side2 img{
+  width: auto;
+  height: 200px;
+  border-radius: 20px;
+}
+.side2{
+  display: flex;
+  justify-content: end;
+}
+.end{
+  display: flex;
+  padding: 40px;
+  justify-content: space-between;
+  gap: 30px;
+  width: 100%;
+  align-items: center;
+  
+}footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; 
+  margin: 0 auto;
+  padding: 10px;
+}
+
+footer p {
+  font-size: 30px;
+  color: #003399;
+  font-weight: 700;
+}
+
+.socials {
+  display: flex;
+  gap: 20px;
+}
+
+.socials a {
+  color: white;
+  font-size: 25px;
+  transition: 0.3s ease;
+}
+
+.socials a:hover {
+  color: #c9ab00;
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
   }
 }
 
+@media (max-width: 1451px) {
+.left-side{
+  display: none;
+}
+body{
+  display: flex;
+}
+
+}
+.social-icons-container {
+  display: flex;
+  justify-content: center;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icon-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.icon-card:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.icon-card svg {
+  fill: white;
+  width: 24px;
+  height: 24px;
+}
+
+/*! chatgpt using started */
+.instagram svg {
+  fill: #E1306C;
+}
+.github svg {
+  fill: #333;
+}
+.twitter svg {
+  fill: #1DA1F2;
+}
+.telegram svg {
+  fill: #0088CC;
+}
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  height: 100vh; /* ekran balandligi */
+  background: black;
+  color: white;
+  overflow: hidden; /* butun sahifa scrollmasin */
+}
+
+/* Chap panel (qotib turadigan) */
+.left-side {
+  width: 250px; /* chap taraf kengligi */
+  height: 100vh; /* butun ekran */
+  background-color: #111417;
+  padding: 20px;
+  position: fixed; /* joyidan qimirlamaydi */
+  top: 0;
+  left: 0;
+}
+
+/* O‘ng taraf (scroll qilinadigan) */
+.bar {
+  margin-left: 250px; /* chap panelga joy qoldiramiz */
+  flex: 1;
+  overflow-y: auto; /* faqat y o‘qi bo‘yicha scroll */
+  padding: 20px;
+  background-color: #111417;
+
+}
+.all{
+  display: flex;
+  
+  gap: 9px;
 }
